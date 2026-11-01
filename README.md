@@ -141,7 +141,7 @@ Results are saved to `results.json`. Visualization is saved to `demo_video_resul
 | OmniShotCut (paper) | 3 encoders, 34.5M params. Reproduces the paper (Table 1) results. | [Download](https://huggingface.co/uva-cv-lab/OmniShotCut_paper) |
 | OmniShotCut (preview) | 6 encoders, 41M params. Early preview release. | [Download](https://huggingface.co/uva-cv-lab/OmniShotCut) |
 
-**v1.5** is a drop-in replacement (same filename and interface): it fires far fewer false cuts on continuous camera motion and lighting/strobe changes, recovers more dense fast cuts, and keeps the same accuracy on clean content.
+**v1.5** is a drop-in replacement (same filename and interface): it has fewer false cuts on continuous camera motion and lighting/strobe changes, recovers more dense fast cuts, and keeps the same accuracy on clean content.
 
 
 
@@ -152,6 +152,7 @@ Results are saved to `results.json`. Visualization is saved to `demo_video_resul
 
 ## Awesome work using OmniShotCut
 
+- [Hy-Nomas](https://arxiv.org/abs/2610.36729): Uses OmniShotCut for shot-boundary detection to split raw videos into clips during data preprocessing for interactive world generation.
 - [DreamX-Creator](https://arxiv.org/abs/2608.31106): Applies OmniShotCut for fine-grained shot-boundary detection and transition labeling during finetuning-data curation, discarding candidate segments that contain or span a detected transition.
 - [Sekai2](https://arxiv.org/abs/2608.09449): Uses OmniShotCut to detect hard cuts and gradual transitions, then partitions continuous perspective shots into clean clips (up to 120s) for world-model pretraining data.
 - [ContextMaster](https://arxiv.org/abs/2608.04956): Invokes OmniShotCut to segment multi-shot videos and localize individual shots, both for its Interactive Director tool and for preparing addition/removal/replacement training data.
